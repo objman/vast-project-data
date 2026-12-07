@@ -45,4 +45,10 @@ if [ "$WITH_FLUX" = "1" ]; then
   } || echo "ATTENZIONE: download Flux fallito (licenza HF non accettata? token?)"
 fi
 
+if [ "$WITH_KONTEXT" = "1" ]; then
+  {
+    dl $BFL_K/flux1-kontext-dev.safetensors  $M/diffusion_models/flux1-kontext-dev.safetensors
+  } || echo "ATTENZIONE: download Kontext fallito (licenza HF non accettata?)"
+fi
+
 echo "Provisioning completato"
